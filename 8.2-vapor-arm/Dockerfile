@@ -1,9 +1,9 @@
 # Base Vapor PHP 8.2 construida aqui a partir de laravel/vapor-dockerfiles@7bd055c (php82-arm.Dockerfile),
 # porque a laravelphp/vapor:php82 parou no 8.2.35. Unica mudanca no estagio vapor: o FROM
-# aponta pro 8.2.36 e o runtime vem de vapor-runtime/. Voltar pro FROM laravelphp/vapor:php82
+# aponta pro 8.2.37 e o runtime vem de vapor-runtime/. Voltar pro FROM laravelphp/vapor:php82
 # quando a Laravel publicar a correcao. Agente New Relic travado na 12.12.0.41, a mesma da
 # imagem anterior, pra que a unica mudanca seja o PHP.
-FROM --platform=linux/arm64 php:8.2.36-fpm-alpine AS vapor
+FROM --platform=linux/arm64 php:8.2.37-fpm-alpine AS vapor
 
 ONBUILD ARG __VAPOR_RUNTIME=
 ONBUILD RUN if [ -z "$__VAPOR_RUNTIME" ] ; then \
