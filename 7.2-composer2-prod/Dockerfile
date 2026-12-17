@@ -36,7 +36,7 @@ COPY newrelic-agent-wraprec-16bit.patch /nr-patch/newrelic-agent-wraprec-16bit.p
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
         autoconf build-essential git pkg-config \
-        libpcre3-dev libprotobuf-c-dev php7.2-cli php7.2-dev && \
+        libpcre3-dev libprotobuf-c-dev protobuf-c-compiler php7.2-cli php7.2-dev && \
     mkdir -p /out /src/redis && \
     curl -fsSLo /tmp/redis.tgz "https://pecl.php.net/get/redis-${PHPREDIS_VERSION}.tgz" && \
     echo "${PHPREDIS_SHA256}  /tmp/redis.tgz" | sha256sum -c - && \
